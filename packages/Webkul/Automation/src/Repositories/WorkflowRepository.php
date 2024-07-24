@@ -2,17 +2,15 @@
 
 namespace Webkul\Automation\Repositories;
 
-use Webkul\Core\Eloquent\Repository;
 use Webkul\Automation\Contracts\Workflow;
+use Webkul\Core\Eloquent\Repository;
 
 class WorkflowRepository extends Repository
 {
     /**
-     * Specify Model class name
-     *
-     * @return mixed
+     * Specify Model class name.
      */
-    public function model()
+    public function model(): string
     {
         return Workflow::class;
     }
