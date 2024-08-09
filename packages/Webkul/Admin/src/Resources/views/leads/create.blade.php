@@ -86,11 +86,10 @@
 
                             <div class="w-1/2">
                                 <!-- Lead Details Title and Description -->
-
                                 <x-admin::attributes
                                     :custom-attributes="app('Webkul\Attribute\Repositories\AttributeRepository')->findWhere([
                                         ['code', 'NOTIN', ['lead_value', 'lead_type_id', 'lead_source_id', 'expected_close_date', 'user_id']],
-                                        'entity_type' => 'persons',
+                                        'entity_type' => 'leads',
                                         'quick_add'   => 1
                                     ])"
                                     :custom-validations="[
