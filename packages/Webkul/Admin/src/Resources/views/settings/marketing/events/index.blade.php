@@ -9,12 +9,12 @@
         <div class="flex items-center justify-between rounded-lg border border-gray-200 bg-white px-4 py-2 text-sm dark:border-gray-800 dark:bg-gray-900 dark:text-gray-300">
             <div class="flex flex-col gap-2">
                 <div class="flex cursor-pointer items-center">
-                    {!! view_render_event('admin.settings.marketing-events.index.breadcrumbs.before') !!}
+                    {!! view_render_event('admin.settings.marketing.events.index.breadcrumbs.before') !!}
 
                     <!-- Bredcrumbs -->
-                    <x-admin::breadcrumbs name="settings.marketing_events" />
+                    <x-admin::breadcrumbs name="settings.marketing.events" />
 
-                    {!! view_render_event('admin.settings.marketing-events.index.breadcrumbs.after') !!}
+                    {!! view_render_event('admin.settings.marketing.events.index.breadcrumbs.after') !!}
                 </div>
 
                 <div class="text-xl font-bold dark:text-gray-300">
@@ -25,7 +25,7 @@
             <div class="flex items-center gap-x-2.5">                
                 <!-- Create button for Marketing Event -->
                 <div class="flex items-center gap-x-2.5">
-                    {!! view_render_event('admin.settings.marketing-events.index.breadcrumbs.after') !!}
+                    {!! view_render_event('admin.settings.marketing.events.index.breadcrumbs.after') !!}
 
                     <button
                         type="button"
@@ -35,7 +35,7 @@
                         @lang('admin::app.settings.marketing.events.index.create-btn')
                     </button>
 
-                    {!! view_render_event('admin.settings.marketing-events.index.create_button.after') !!}
+                    {!! view_render_event('admin.settings.marketing.events.index.create_button.after') !!}
                 </div>
             </div>
         </div>
@@ -127,7 +127,7 @@
                 </x-admin::datagrid>
 
                 <Teleport to="body">
-                    {!! view_render_event('admin.settings.marketing-events.index.form_controls.before') !!}
+                    {!! view_render_event('admin.settings.marketing.events.index.form_controls.before') !!}
         
                     <x-admin::form
                         v-slot="{ meta, errors, handleSubmit }"
@@ -135,11 +135,11 @@
                         ref="eventForm"
                     >
                         <form @submit="handleSubmit($event, createOrUpdate)">
-                            {!! view_render_event('admin.settings.marketing-events.index.form_controls.modal.before') !!}
+                            {!! view_render_event('admin.settings.marketing.events.index.form_controls.modal.before') !!}
         
                             <x-admin::modal ref="marketingModal">
                                 <x-slot:header>
-                                    {!! view_render_event('admin.settings.marketing-events.index.form_controls.modal.header.dropdown.before') !!}
+                                    {!! view_render_event('admin.settings.marketing.events.index.form_controls.modal.header.dropdown.before') !!}
         
                                     <p class="text-lg font-bold text-gray-800 dark:text-white">
                                         @{{ 
@@ -149,11 +149,11 @@
                                         }}
                                     </p>
 
-                                    {!! view_render_event('admin.settings.marketing-events.index.form_controls.modal.header.dropdown.after') !!}
+                                    {!! view_render_event('admin.settings.marketing.events.index.form_controls.modal.header.dropdown.after') !!}
                                 </x-slot>
         
                                 <x-slot:content>
-                                    {!! view_render_event('admin.settings.marketing-events.index.form_controls.modal.content.controls.before') !!}
+                                    {!! view_render_event('admin.settings.marketing.events.index.form_controls.modal.content.controls.before') !!}
         
                                     <!-- Name -->
                                     <x-admin::form.control-group>
@@ -209,7 +209,7 @@
                                         <x-admin::form.control-group.error control-name="date" />
                                     </x-admin::form.control-group>
 
-                                    {!! view_render_event('admin.settings.marketing-events.index.form_controls.modal.content.controls.after') !!}
+                                    {!! view_render_event('admin.settings.marketing.events.index.form_controls.modal.content.controls.after') !!}
                                 </x-slot>
         
                                 <x-slot:footer>
